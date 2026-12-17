@@ -80,8 +80,8 @@ The CAD model of the prototype is also available in Onshape: **[Main Prototype C
 Videos:
 
 - **[Fencing Wire from Waste Cans: Prototype Demonstration](https://youtu.be/PfGfU24g3dw)** (first prototype)
-- **How to use the machine:** [link]
-- **How to build the machine:** (https://youtu.be/d8tD2PGgNf0?si=Qmfd1EnO7CGBBm-X)
+- **How to use the machine:** https://youtu.be/ZKW1JeBkEa0?si=73_m7M5RYQO9Ov_G
+- **How to build the machine:** https://youtu.be/d8tD2PGgNf0?si=Qmfd1EnO7CGBBm-X
 
 ---
 
