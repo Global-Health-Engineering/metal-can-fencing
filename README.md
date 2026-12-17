@@ -7,7 +7,7 @@ This repository contains a purely mechanical, hand-operated machine that turns w
 
 
 <p align="center">
-  <img src="media/photo/prototype_v2.png" alt="Improved can-to-wire prototype on a wooden baseplate" width="700">
+  <img src="media/v2/photos/machine/IMG_7099.HEIC" alt="Improved can-to-wire prototype on a wooden baseplate" width="700">
 </p>
 
 ## Contents
@@ -47,7 +47,7 @@ This repository contains a purely mechanical, hand-operated machine that turns w
 
 ## Building the Machine
 
-Everything needed is in the **[User Guide](docs/user_guide.pdf)**:
+Everything needed is in the **[User Guide](docs/User_Guide.pdf)**:
 
 1. **Parts:** all printed parts and all non-printed parts (screws, bolts, blades, baseboard) with quantities and sources
 2. **Print settings:** the settings of the 3MF project (0.16 mm layer height, 2 walls, 15 % grid infill, tree supports, PLA)
@@ -61,7 +61,7 @@ Quick start:
 2. Buy the non-printed parts listed in the user guide.
 3. Follow the assembly steps in the user guide or the assembly video.
 
-The CAD model of the prototype is also available in Onshape: **[Main Prototype CAD](https://cad.onshape.com/documents/85e6de6017a37f12d6a3c2e9/w/624e25fabe076b6094cd570a/e/ef13d64fd9b0a9b642ac96d9?renderMode=0&uiState=6a1bec5a71857acb131fa152)**
+The CAD model of the prototype is also available in Onshape: **[Main Prototype CAD](https://cad.onshape.com/documents/f859a49d926e1369c36e90e1/w/a44f104b350c61edd1ce9a81/e/e59c3610a8e270d93169b7d7?renderMode=0&uiState=6b247242b4250c155ddba3e3)**
 
 ---
 
