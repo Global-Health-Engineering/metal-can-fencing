@@ -91,9 +91,9 @@ Videos:
 Wire samples were hung between two 3D-printed clamps. A bucket below was filled with water until the sample broke, and the bucket was weighed. 29 samples were tested: 23 machine-made joints clamped on the wire, 2 joints clamped directly at the joint, 3 continuous wires without a joint (from the same cans as three of the joint samples) and 1 hand-tied knot for reference.
 
 <p align="center">
-  <img src="media/photo/load_test_setup.jpg" alt="Load test setup with a wire sample between two clamps and a water bucket below" width="250">
-  <img src="media/photo/load_test_samples_1.jpg" alt="Broken wire samples in the clamps after testing" width="250">
-  <img src="media/photo/load_test_samples_2.jpg" alt="More broken wire samples in the clamps after testing" width="250">
+  <img src="media/v2/photos/testing/IMG_6964.HEIC" alt="Load test setup with a wire sample between two clamps and a water bucket below" width="250">
+  <img src="media/v2/photos/samples/IMG_6969.HEIC" alt="Broken wire samples in the clamps after testing" width="250">
+  <img src="media/v2/photos/samples/IMG_6977.HEIC" alt="More broken wire samples in the clamps after testing" width="250">
 </p>
 
 ### Results
