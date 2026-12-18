@@ -6,7 +6,7 @@
 This repository contains a purely mechanical, hand-operated machine that turns waste aluminium cans into wire for fencing, together with its build documentation and test data. The goal is a low-cost way for smallholder farmers in Malawi to protect their crops from free-roaming goats, using cans that are collected but not recycled locally (for example in Cape Maclear).
 
 <p align="center">
-  <img src="media/v2/photos/machine/IMG_7099.HEIC" alt="Improved can-to-wire prototype on a wooden baseplate" width="700">
+  <img src="media/v2/photos/machine/IMG_7099.jpeg" alt="Improved can-to-wire prototype on a wooden baseplate" width="700">
 </p>
 
 ## Contents
@@ -90,9 +90,9 @@ Videos:
 Wire samples were hung between two 3D-printed clamps. A bucket below was filled with water until the sample broke, and the bucket was weighed. 29 samples were tested: 23 machine-made joints clamped on the wire, 2 joints clamped directly at the joint, 3 continuous wires without a joint (from the same cans as three of the joint samples) and 1 hand-tied knot for reference.
 
 <p align="center">
-  <img src="media/v2/photos/testing/IMG_6964.jpg" alt="Load test setup with a wire sample between two clamps and a water bucket below" width="250">
-  <img src="media/v2/photos/testing/IMG_6969.jpg" alt="Broken wire samples in the clamps after testing" width="250">
-  <img src="media/v2/photos/testing/IMG_6977.jpg" alt="More broken wire samples in the clamps after testing" width="250">
+  <img src="media/v2/photos/testing/IMG_6964.jpeg" alt="Load test setup with a wire sample between two clamps and a water bucket below" width="250">
+  <img src="media/v2/photos/testing/IMG_6969.jpeg" alt="Broken wire samples in the clamps after testing" width="250">
+  <img src="media/v2/photos/testing/IMG_6977.jpeg" alt="More broken wire samples in the clamps after testing" width="250">
 </p>
 
 ### Results
