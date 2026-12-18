@@ -92,8 +92,8 @@ Wire samples were hung between two 3D-printed clamps. A bucket below was filled 
 
 <p align="center">
   <img src="media/v2/photos/testing/IMG_6964.HEIC" alt="Load test setup with a wire sample between two clamps and a water bucket below" width="250">
-  <img src="media/v2/photos/samples/IMG_6969.HEIC" alt="Broken wire samples in the clamps after testing" width="250">
-  <img src="media/v2/photos/samples/IMG_6977.HEIC" alt="More broken wire samples in the clamps after testing" width="250">
+  <img src="media/v2/photos/testing/IMG_6969.HEIC" alt="Broken wire samples in the clamps after testing" width="250">
+  <img src="media/v2/photos/testing/IMG_6977.HEIC" alt="More broken wire samples in the clamps after testing" width="250">
 </p>
 
 ### Results
