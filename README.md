@@ -6,7 +6,7 @@
 This repository contains a purely mechanical, hand-operated machine that turns waste aluminium cans into wire for fencing, together with its build documentation and test data. The goal is a low-cost way for smallholder farmers in Malawi to protect their crops from free-roaming goats, using cans that are collected but not recycled locally (for example in Cape Maclear).
 
 <p align="center">
-  <img src="media/v2/photos/machine/IMG_7099.jpg" alt="Improved can-to-wire prototype on a wooden baseplate" width="700">
+  <img src="media/v2/photos/machine/IMG_7099.HEIC" alt="Improved can-to-wire prototype on a wooden baseplate" width="700">
 </p>
 
 ## Contents
