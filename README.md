@@ -68,7 +68,7 @@ The CAD model of the prototype is also available in Onshape: **[Main Prototype C
 ## Using the Machine
 
 <p align="center">
-  <img src="media/photo/can_selection.png" alt="Four cans: a crushed and a badly dented can marked with red crosses, a slightly dented and an undamaged can marked with green checks" width="600">
+  <img src="media/v2/photos/machine/Cans_comparison_marked.png" alt="Four cans: a crushed and a badly dented can marked with red crosses, a slightly dented and an undamaged can marked with green checks" width="600">
   <br>
   <em>Crushed or badly dented cans cannot be used. Slightly dented cans work once straightened.</em>
 </p>
