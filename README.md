@@ -5,7 +5,6 @@
 
 This repository contains a purely mechanical, hand-operated machine that turns waste aluminium cans into wire for fencing, together with its build documentation and test data. The goal is a low-cost way for smallholder farmers in Malawi to protect their crops from free-roaming goats, using cans that are collected but not recycled locally (for example in Cape Maclear).
 
-
 <p align="center">
   <img src="media/v2/photos/machine/IMG_7099.HEIC" alt="Improved can-to-wire prototype on a wooden baseplate" width="700">
 </p>
@@ -29,9 +28,9 @@ This repository contains a purely mechanical, hand-operated machine that turns w
 | Wire per can | up to 1.5 m |
 | Time per can | about 5 min |
 | Power | none, fully hand-operated |
-| Can sizes | different sizes work |
+| Can sizes | different sizes work, only the top and bottom slicers need adjusting |
 | Material | 22 printed parts (PLA), standard screws, a wooden baseboard, rotary blades |
-| Break load | up to 8 kg, weakpoints about 2 kg on average, see [Testing](#testing) |
+| Breaking load | wire up to 8.5 kg, joints (the weak point) about 2 kg on average, see [Testing](#testing) |
 
 ---
 
@@ -68,7 +67,7 @@ The CAD model of the prototype is also available in Onshape: **[Main Prototype C
 ## Using the Machine
 
 <p align="center">
-  <img src="media/photo/can_selection.png" alt="Four cans: a crushed and a badly dented can marked with red crosses, a slightly dented and an undamaged can marked with green checks" width="600">
+  <img src="media/v2/photos/machine/Cans_comparison_marked.png" alt="Four cans: a crushed and a badly dented can marked with red crosses, a slightly dented and an undamaged can marked with green checks" width="600">
   <br>
   <em>Crushed or badly dented cans cannot be used. Slightly dented cans work once straightened.</em>
 </p>
@@ -79,9 +78,8 @@ The CAD model of the prototype is also available in Onshape: **[Main Prototype C
 
 Videos:
 
-- **[Fencing Wire from Waste Cans: Prototype Demonstration](https://youtu.be/PfGfU24g3dw)** (first prototype)
-- **How to use the machine:** https://youtu.be/ZKW1JeBkEa0?si=73_m7M5RYQO9Ov_G
-- **How to build the machine:** https://youtu.be/d8tD2PGgNf0?si=Qmfd1EnO7CGBBm-X
+- **[How to use the machine](https://youtu.be/ZKW1JeBkEa0)**
+- **[How to build the machine](https://youtu.be/d8tD2PGgNf0)**
 
 ---
 
@@ -92,9 +90,9 @@ Videos:
 Wire samples were hung between two 3D-printed clamps. A bucket below was filled with water until the sample broke, and the bucket was weighed. 29 samples were tested: 23 machine-made joints clamped on the wire, 2 joints clamped directly at the joint, 3 continuous wires without a joint (from the same cans as three of the joint samples) and 1 hand-tied knot for reference.
 
 <p align="center">
-  <img src="media/photo/load_test_setup.jpg" alt="Load test setup with a wire sample between two clamps and a water bucket below" width="250">
-  <img src="media/photo/load_test_samples_1.jpg" alt="Broken wire samples in the clamps after testing" width="250">
-  <img src="media/photo/load_test_samples_2.jpg" alt="More broken wire samples in the clamps after testing" width="250">
+  <img src="media/v2/photos/testing/IMG_6964.jpg" alt="Load test setup with a wire sample between two clamps and a water bucket below" width="250">
+  <img src="media/v2/photos/testing/IMG_6969.jpg" alt="Broken wire samples in the clamps after testing" width="250">
+  <img src="media/v2/photos/testing/IMG_6977.jpg" alt="More broken wire samples in the clamps after testing" width="250">
 </p>
 
 ### Results
@@ -106,14 +104,14 @@ Wire samples were hung between two 3D-printed clamps. A bucket below was filled 
 | Wire without joint | 3 | 6.5 kg | 6.8 kg | 2.1 kg |
 
 <p align="center">
-  <img src="results/figures/breaking_load_comparison.png" alt="Bar chart of average breaking load: joint clamped at the wire 2.1 kg, joint clamped at the joint 3.8 kg, wire without joint 6.5 kg" width="600">
+  <img src="media/v2/photos/testing/plot1.png" alt="Bar chart of average breaking load: joint clamped at the wire 2.1 kg, joint clamped at the joint 3.8 kg, wire without joint 6.5 kg" width="600">
   <br>
-  <img src="results/figures/joint_distribution.png" alt="Histogram of 23 joint tests: most broke between 1 and 2 kg, one held between 4.5 and 5 kg" width="600">
+  <img src="media/v2/photos/testing/plot2.png" alt="Histogram of 23 joint tests: most broke between 1 and 2 kg, one held between 4.5 and 5 kg" width="600">
 </p>
 
 - A joint holds about **30 %** of the load of wire from the same can (n = 3).
 - Most joints broke between 1 and 2 kg, the strongest held almost 5 kg.
-- The results vary a lot: strength depends on how well the wire and joint is made and on the can type, since cans have different wall thicknesses.
+- The results vary a lot: strength depends on how well the wire and joint are made and on the can type, since cans have different wall thicknesses.
 
 ### Limitations
 
@@ -121,40 +119,46 @@ Wire samples were hung between two 3D-printed clamps. A bucket below was filled 
 - Small groups for the comparison samples (2 and 3 tests).
 - Breaking load only, no tensile strength in MPa (the cross-section of the twisted strip is not well defined).
 
-
-
 ---
 
 ## Repository Structure
 
 ```
-
 ├── docs/
 │   ├── zanggerf_proposal.pdf       # Research proposal of the first project
 │   ├── hdangel_proposal.pdf        # Research proposal of the second project
-│   ├── user_guide.pdf              # User guide: parts, printing, assembly, use
-│   ├── baseplate.pdf
-│   ├── part_list.xlsx              # Part list of the first prototype
+│   ├── User_Guide.pdf              # User guide: parts, printing, assembly, use
+│   ├── Baseplate_Drawing.pdf       # Drilling template for the baseplate (print on A3 at 100 %)
 │   └── parameter_testing.xlsx      # Can dimensions, wire types, parameters (v1) and joint tests (v2)
 │
 ├── hardware/
-│   ├── v1/                         # First prototype (Fabian Zangger)
-│   │   ├── non_print_parts/
+│   ├── v1/                         # First prototype (Fabian Zangger), .stl files by module
+│   │   ├── non_print_parts/        # Parts to be bought or manufactured, not printed
 │   │   ├── opener/
 │   │   ├── slicer/
 │   │   ├── transmission/
 │   │   └── twister/
-│   └── v2/
-│       └── wire_fencing.3mf        # Bambu Studio project with all printed parts and settings
+│   └── v2/                         # Second prototype
+│       ├── wire_fencing.3mf        # Bambu Studio project with all printed parts and settings
+│       ├── can_straightener.3mf    # Dent remover for dented cans
+│       ├── axes_and_mounts/        # .stl files, sorted by module
+│       ├── baseplate/
+│       ├── can_opener/
+│       ├── gears/
+│       ├── press/
+│       ├── slicer/
+│       ├── spool_winder/
+│       └── wire_twister/
 │
 ├── media/
-│   └── v1/                         
-│   │   ├── photos/
-│   │  
+│   ├── v1/
+│   │   └── photos/                 # Photos of the first prototype and wire types
 │   └── v2/
-│       ├── machine/
-│       ├── samples/
-│       └── testing/ 
+│       ├── photos/
+│       │   ├── machine/            # Photos of the second prototype
+│       │   ├── samples/            # Wire and joint samples
+│       │   └── testing/            # Load tests and result plots
+│       └── videos/
 │
 └── README.md
 ```
