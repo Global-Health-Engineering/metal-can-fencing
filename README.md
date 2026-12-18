@@ -105,9 +105,9 @@ Wire samples were hung between two 3D-printed clamps. A bucket below was filled 
 | Wire without joint | 3 | 6.5 kg | 6.8 kg | 2.1 kg |
 
 <p align="center">
-  <img src="results/figures/breaking_load_comparison.png" alt="Bar chart of average breaking load: joint clamped at the wire 2.1 kg, joint clamped at the joint 3.8 kg, wire without joint 6.5 kg" width="600">
+  <img src="media/v2/photos/testing/plot1" alt="Bar chart of average breaking load: joint clamped at the wire 2.1 kg, joint clamped at the joint 3.8 kg, wire without joint 6.5 kg" width="600">
   <br>
-  <img src="results/figures/joint_distribution.png" alt="Histogram of 23 joint tests: most broke between 1 and 2 kg, one held between 4.5 and 5 kg" width="600">
+  <img src="media/v2/photos/testing/plot2" alt="Histogram of 23 joint tests: most broke between 1 and 2 kg, one held between 4.5 and 5 kg" width="600">
 </p>
 
 - A joint holds about **30 %** of the load of wire from the same can (n = 3).
